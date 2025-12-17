@@ -54,7 +54,7 @@ if 'orchestrator' not in st.session_state:
     st.session_state.orchestrator = IntelligentOrchestrator()
 
 # --- Custom Header with Logo and Name ---
-logo = Image.open('/Users/user/Desktop/New Folder With Items/supernal_infotech_pvt_ltd_logo (1).jpeg')
+logo = Image.open('https://www.supernal-it.com/static/media/LogoSup.85733d75350274ab983f.png')
 col1, col2 = st.columns([1, 6])
 with col1:
     st.image(logo, width=70)
