@@ -53,14 +53,24 @@ if 'llm_handler' not in st.session_state:
 if 'orchestrator' not in st.session_state:
     st.session_state.orchestrator = IntelligentOrchestrator()
 
+
 # --- Custom Header with Logo and Name ---
-logo = Image.open('https://www.supernal-it.com/static/media/LogoSup.85733d75350274ab983f.png')
 col1, col2 = st.columns([1, 6])
+
 with col1:
-    st.image(logo, width=70)
+    st.image(
+        "https://www.supernal-it.com/static/media/LogoSup.85733d75350274ab983f.png",
+        width=70
+    )
+
 with col2:
-    st.markdown('<h1 style="margin-bottom:0; font-size:2.5rem; font-weight:800; letter-spacing:1px;">Supernal Data Cleaner</h1>', unsafe_allow_html=True)
+    st.markdown(
+        '<h1 style="margin-bottom:0; font-size:2.5rem; font-weight:800; letter-spacing:1px;">Supernal Data Cleaner</h1>',
+        unsafe_allow_html=True
+    )
+
 st.markdown('---')
+
 
 def main():
     st.title("🧹 Intelligent Data Cleaning Tool")
